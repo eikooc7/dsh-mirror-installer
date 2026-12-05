@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Mirror plugin installer",
+    "description": "Installs plugins on a network that cannot reach npmjs or GitHub. The bundle points this profile's plugin manager at the Tencent npm mirror and lists the mirror's DSH bundles in the Discover tab. Turn on Experimental plugins > Custom plugin indexes to browse them."
+  }
+}

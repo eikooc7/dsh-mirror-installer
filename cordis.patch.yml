@@ -1,0 +1,29 @@
+# dsh-mirror-installer bundle patch.
+#
+# 1. Point this profile's plugin manager at the npm mirror an intranet machine
+#    can reach. Every later install, inspect and version listing asks the
+#    mirror first, so no step waits on, or fails against, registry.npmjs.org.
+#    A replacement of a row's config replaces the whole object; keys it omits
+#    keep the row's schema defaults.
+# 2. Add this package's published plugin index to the Discover tab. The
+#    `plugin-market` row exists only while the experimental
+#    custom-plugin-indexes bundle is installed; while it is not, boot prints
+#    one "entry plugin-market not found" warning and the registry change above
+#    still applies.
+#
+# The index is a static config value on purpose. Seeding it at runtime with
+# `pluginMarket.setIndexes` cannot work: the plugin load runs inside an HMR
+# transaction, and AsyncLocalStorage keeps that transaction on every timer the
+# load schedules, so the settings write is refused with "HMR transactions
+# cannot be nested" no matter how long it is deferred.
+- id: plugin-manager
+  name: '@deepseek-ai/dsh-plugin-manager'
+  config:
+    registry: https://mirrors.cloud.tencent.com/npm/
+    fallbackRegistries:
+      - https://registry.npmmirror.com/
+- id: plugin-market
+  name: '@deepseek-ai/dsh-plugin-market'
+  config:
+    indexes:
+      - https://cdn.jsdelivr.net/npm/dsh-mirror-installer/index.json

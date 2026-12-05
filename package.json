@@ -1,0 +1,59 @@
+{
+  "name": "dsh-mirror-installer",
+  "version": "0.1.0",
+  "description": "Install DSH plugins on a network that cannot reach npmjs or GitHub: points the profile's plugin manager at the npm mirror it can reach, and adds a mirror-backed plugin index to the Discover tab.",
+  "type": "module",
+  "icon": "icon.svg",
+  "exports": {
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./index.json": "./index.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "index.json",
+    "catalog.txt",
+    "locale",
+    "icon.svg",
+    "scripts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "deepseek-harness",
+    "plugin-manager",
+    "mirror",
+    "registry",
+    "npm-mirror",
+    "tencent-mirror",
+    "npmmirror",
+    "jsdelivr",
+    "offline",
+    "intranet",
+    "air-gapped",
+    "plugin-index",
+    "market-index",
+    "内网",
+    "镜像",
+    "插件安装"
+  ],
+  "author": "dsh-mirror-installer contributors",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}

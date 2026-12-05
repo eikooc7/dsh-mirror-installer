@@ -1,0 +1,5 @@
+node_modules/
+*.tgz
+scan-results.tsv
+candidates.tsv
+build-failures.txt

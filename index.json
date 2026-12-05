@@ -1,0 +1,1704 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Mirror plugin catalog",
+    "zh": "镜像插件目录"
+  },
+  "description": {
+    "en": "DSH bundles served by the npm mirror this machine can reach, built for DSH 0.2.2-rc.5.",
+    "zh": "本机可访问的 npm 镜像提供的 DSH 插件，面向 DSH 0.2.2-rc.5 构建。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-ide-git",
+      "description": "DSH plugin: an IDE-grade Git tool window as a native dsh-better-sidebar tab — branch tree, commit graph, changes, commit details, JetBrains-style actions, in the right sidebar and the bottom panel. | DSH 插件:IDE 级 Git 工具窗口,以 dsh-better-sidebar 原生 Tab 挂载——分",
+      "homepage": "https://github.com/KannaKuron/dsh-ide-git",
+      "versions": [
+        {
+          "version": "0.38.4",
+          "publishTimestamp": 1796284785,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dsh-electron/dsh-plugin-git",
+      "description": "Portable Git repository service and DSH client experience",
+      "homepage": "https://github.com/cherrchen/dsh-plugin-git#readme",
+      "versions": [
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1795056378,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": "0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.6-alpha.1 || 0.1.6-alpha.2 || 0.1.7-alpha.1 || 0.1.7-alpha.2 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-alpha.3 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@michengai/dsh-code-review",
+      "description": "DSH Code Review — 为 DeepSeek Harness 提供 Codex 风格代码审查、原生独立子 Agent、灵活范围选择和中英文报告 · Codex-style code review with native independent agents, flexible scope selection, and bilingual reports for DSH",
+      "author": "MichengAI",
+      "homepage": "https://github.com/MichengAI/dsh-code-review#readme",
+      "versions": [
+        {
+          "version": "1.0.17",
+          "publishTimestamp": 1796038831,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@feng0531/dsh-code-review",
+      "description": "Read-only Git/SVN code review for DSH",
+      "homepage": "https://github.com/f-e-n-g-0531/dsh-code-review#readme",
+      "versions": [
+        {
+          "version": "0.96.3",
+          "publishTimestamp": 1796202614,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-memory",
+      "description": "Long-term memory plugin for DeepSeek Harness: persistent cross-session markdown memory with a soul/persona file, auto-injected at every session start, plus remember/recall/consolidate/forget workflows and portable migration tooling.",
+      "homepage": "https://github.com/LittleBlackTong/dsh-plugin-memory#readme",
+      "versions": [
+        {
+          "version": "0.22.0",
+          "publishTimestamp": 1796031832,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": "^0.2.1-rc.5 || ^0.2.2-rc.2 || ^0.2.2-rc.5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-tag-memory",
+      "description": "Tag-based long-term memory for DSH agents.",
+      "author": "marsma-101",
+      "homepage": "https://github.com/marsma-101/dsh-tag-memory#readme",
+      "versions": [
+        {
+          "version": "1.7.1",
+          "publishTimestamp": 1795142376,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-context-mode",
+      "description": "Native DSH plugin for context-mode: SQLite FTS5 indexing, bounded execution, and context window protection",
+      "author": "Phillip Webber",
+      "homepage": "https://github.com/Domush/dsh-plugin-context-mode#readme",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "publishTimestamp": 1794372856,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-boost",
+      "description": "Cut DSH token usage by projecting tool receipts and substituting deterministic read-only calls.",
+      "homepage": "https://github.com/SAXEM1997/dsh-boost",
+      "versions": [
+        {
+          "version": "0.4.10",
+          "publishTimestamp": 1795712086,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.4 <0.2.3-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-debugging",
+      "description": "For DSH plugin development: runtime diagnostics and in-place fixes your agent can run itself.",
+      "homepage": "https://github.com/dsh-plugin-lab/dsh-plugin-debugging#readme",
+      "versions": [
+        {
+          "version": "0.8.3",
+          "publishTimestamp": 1795945881,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3 <0.2.3-0 || >=0.2.3-alpha.1 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-stats",
+      "description": "General usage stats for DeepSeek Harness: throughput, tokens, cost, tool calls, and activity — charted in the Web UI. TypeScript superset of dsh-plugin-tokspeed.",
+      "author": "Huakun Shen",
+      "homepage": "https://github.com/HuakunShen/dsh-plugin-stats#readme",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1791035057,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-watcher",
+      "description": "Read-only DSH session insights and local model usage statistics",
+      "homepage": "https://github.com/aa2246740/dsh-watcher#readme",
+      "versions": [
+        {
+          "version": "0.11.0",
+          "publishTimestamp": 1796394080,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.2.3-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-undo-savepoint",
+      "description": "DSH undo/rollback system: snapshot config files on change, undo/redo the last action from the WebUI or by chat, and roll back broken plugin trees without reinstalling. Works even when DSH fails to boot (offline CLI + GUI).",
+      "homepage": "https://github.com/lire1131/dsh-undo-savepoint",
+      "versions": [
+        {
+          "version": "0.5.3",
+          "publishTimestamp": 1795620107,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.0.1-0 || >=0.1.0-rc.2 || >=0.1.1-rc.1 || >=0.1.2-alpha.2 || >=0.1.2-rc.1 || >=0.1.5-rc.1 || >=0.1.5-rc.2 || >=0.2.0-rc.2 || >=0.2.1-0 || >=0.2.2-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-offline-updater",
+      "description": "DeepSeek Harness (DSH) plugin: check and update installed profile plugins from npm, with release-age guard and a safe-version fallback.",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1793484145,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@michengai/dsh-skills-manager",
+      "description": "DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH",
+      "author": "MichengAI",
+      "homepage": "https://github.com/MichengAI/dsh-skills-manager#readme",
+      "versions": [
+        {
+          "version": "1.5.7",
+          "publishTimestamp": 1796130985,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-guide",
+      "description": "A practical guide to DSH plugin quality: ENTRY checks, FLOW checks, and BOOST guidance. Community guide; not official, not a certification, not a ranking.",
+      "author": "PerryLink",
+      "homepage": "https://github.com/PerryLink/dsh-plugin-guide#readme",
+      "versions": [
+        {
+          "version": "0.5.12",
+          "publishTimestamp": 1795410816,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-graph",
+      "description": "DSH plugin: graph-based goal management + two-dimensional swimlane kanban (graph_* tools).",
+      "homepage": "https://github.com/miuzel/dsh-graph#readme",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "publishTimestamp": 1796294331,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.2.4-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@junerver/dsh-workspace",
+      "description": "DSH plugin: move a conversation into a directory workspace from the sidebar (drag or menu).",
+      "author": "junerver",
+      "homepage": "https://github.com/junerver/dsh-workspace#readme",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "publishTimestamp": 1795598860,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@objectivex666/dsh-settings-search",
+      "description": "DSH settings panel search plugin – instantly filter setting sections and general items with navigation guidance. Installable via `dsh plugin add`.",
+      "author": "objectivex666",
+      "homepage": "https://github.com/objectivex666/dsh-settings-search#readme",
+      "versions": [
+        {
+          "version": "1.14.1",
+          "publishTimestamp": 1794664020,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@aiwayds/dsh-feishu",
+      "description": "dsh plugin: drive an existing dsh session from Feishu/Lark — round cards, interactive resume, ask-user cards, steer (outbound-only WebSocket bot)",
+      "author": "fan56",
+      "homepage": "https://github.com/fan56/dsh-feishu",
+      "versions": [
+        {
+          "version": "0.18.1",
+          "publishTimestamp": 1795507790,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@cdredfox/dsh-prompt-shortcuts",
+      "description": "DSH plugin: save frequently used prompts as a row of shortcut buttons above the composer.",
+      "author": "cdredfox",
+      "homepage": "https://github.com/cdredfox/dsh-prompt-shortcuts#readme",
+      "versions": [
+        {
+          "version": "1.1.2",
+          "publishTimestamp": 1792207533,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@d0nj/dsh-tui",
+      "description": "Terminal UI for DeepSeek Harness: a full DSH profile in Ink.",
+      "homepage": "https://github.com/d0nj/dsh-tui#readme",
+      "versions": [
+        {
+          "version": "1.2.47",
+          "publishTimestamp": 1794214343,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-harness-pi/dsh-pi",
+      "description": "The oh-my-pi interactive terminal for DeepSeek Harness, as a DSH plugin.",
+      "author": "lanshi17",
+      "homepage": "https://github.com/lanshi17/dsh-pi#readme",
+      "versions": [
+        {
+          "version": "0.14.0",
+          "publishTimestamp": 1796373368,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dingpenghui/dsh-conversation-language",
+      "description": "DSH plugin for switching conversation language between Chinese and English",
+      "author": "Dingpenghui-good",
+      "homepage": "https://github.com/Dingpenghui-good/dsh-conversation-language#readme",
+      "versions": [
+        {
+          "version": "4.0.0",
+          "publishTimestamp": 1794660637,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dr-co/dsh-assistants",
+      "description": "DSH plugin: assistants, virtual users and pair memory bound to sessions (host part)",
+      "versions": [
+        {
+          "version": "0.9.15",
+          "publishTimestamp": 1794930876,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dsh-agentic-roleplay/state",
+      "description": "DSH plugin for roleplay session state: one SQLite database per session, exposed to other plugins as a service over canonical models.",
+      "author": "Firefox2100",
+      "homepage": "https://firefox2100.github.io/dsh-agentic-roleplay/docs/developers/state",
+      "versions": [
+        {
+          "version": "0.15.1",
+          "publishTimestamp": 1796116523,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3 <0.2.3"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dsh-ai-providers/anthropic",
+      "description": "Native Anthropic language model provider for dsh-ai-providers.",
+      "author": "Firefox2100",
+      "homepage": "https://firefox2100.github.io/dsh-ai-providers/docs/official-providers/anthropic",
+      "versions": [
+        {
+          "version": "0.8.0",
+          "publishTimestamp": 1796415599,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.2.3"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dsh-ai-providers/openai",
+      "description": "OpenAI language, embedding, decision, speech, and image provider for DSH.",
+      "author": "Firefox2100",
+      "homepage": "https://firefox2100.github.io/dsh-ai-providers/docs/official-providers/openai",
+      "versions": [
+        {
+          "version": "0.8.0",
+          "publishTimestamp": 1796415585,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.2.3"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dsh-ai-providers/runtime",
+      "description": "DSH plugin that selects and exposes embedding, reranking, decision, speech, and image providers.",
+      "author": "Firefox2100",
+      "homepage": "https://firefox2100.github.io/dsh-ai-providers/docs/intro",
+      "versions": [
+        {
+          "version": "0.8.0",
+          "publishTimestamp": 1796415685,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.2.3"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dsh-market/plugin",
+      "description": "DSH Market 插件端：cordis 侧边栏插件（浏览/搜索/猜你喜欢/一键安装/已装管理），核心逻辑来自 @dsh-market/core",
+      "homepage": "https://github.com/2BingLing/dsh-market#readme",
+      "versions": [
+        {
+          "version": "0.4.25",
+          "publishTimestamp": 1796015168,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dsh-plugin/dsh-loader",
+      "description": "Runtime compatibility shim for dsh (DeepSeek Harness) cordis bundle plugins: decouples third-party plugins from real dsh internal service names, module paths, and RPC details via a version-aware adapter registry.",
+      "homepage": "https://github.com/dsh-plugins/dsh-loader#readme",
+      "versions": [
+        {
+          "version": "1.3.5",
+          "publishTimestamp": 1788799810,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dsh-plugin/dsh-synapse",
+      "description": "Connect QQ, Discord, and GitHub reviews to DSH",
+      "homepage": "https://github.com/dsh-plugins/dsh-synapse#readme",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1796201887,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@gcszhn/mcp-sentinel-deepseek-harness-plugin",
+      "description": "DeepSeek Harness plugin that acts as a sentinel between the AI agent and MCP servers — polling long-running tasks on the agent's behalf so that token-costly status loops never enter the LLM inference path",
+      "homepage": "https://github.com/GCS-ZHN/mcp-sentinel#readme",
+      "versions": [
+        {
+          "version": "1.6.0",
+          "publishTimestamp": 1794706759,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@goodandready/dsh-ollama-cloud-provider",
+      "description": "Ollama Cloud LLM provider plugin for DeepSeek Harness (dsh).",
+      "homepage": "https://github.com/GooDAnDReaDY/dsh-ollama-cloud-provider#readme",
+      "versions": [
+        {
+          "version": "0.1.42",
+          "publishTimestamp": 1795452284,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": "0.2.0-rc.2 || >=0.2.1-rc.2 <0.2.3-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.2.4-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@iroha1145/dsh-modern-ui",
+      "description": "Modern UI browser extension for the unmodified official DSH release",
+      "author": "iroha1145",
+      "homepage": "https://github.com/iroha1145/DSH-Modern-UI#readme",
+      "versions": [
+        {
+          "version": "0.1.25",
+          "publishTimestamp": 1795679247,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@jasonfreelab/dsh-superpowers",
+      "description": "A DSH port of obra/superpowers — the full multi-agent software-development methodology (TDD, planning, debugging, review) as native DSH skills",
+      "author": "JasonFreeLab",
+      "homepage": "https://github.com/JasonFreeLab/dsh-superpowers#readme",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "publishTimestamp": 1794971608,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.4 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/dsh-pet",
+      "description": "Multi-pet companion plugin for the dsh web GUI: a registry-driven floating pet that reacts to model activity, with per-pet naming, petting/feeding interactions and an affinity score",
+      "homepage": "https://github.com/zhu1090093659/dsh-pet#readme",
+      "versions": [
+        {
+          "version": "0.4.22",
+          "publishTimestamp": 1795510559,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@marsken/dsh-studio",
+      "description": "DSH Studio: role-based multi-agent workspace (product / architect / developer / QA) with a live work board, GitLab + Feishu connection settings, all configurable from the web GUI.",
+      "author": "marsken",
+      "homepage": "https://github.com/marsken88/dsh-studio#readme",
+      "versions": [
+        {
+          "version": "0.25.5",
+          "publishTimestamp": 1796214269,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@michengai/dsh-automation",
+      "description": "DSH Automation — 在独立 DSH Session 中按计划执行和管理编码任务 · Schedule and manage coding tasks in isolated DSH sessions",
+      "author": "MichengAI",
+      "homepage": "https://github.com/MichengAI/dsh-automation#readme",
+      "versions": [
+        {
+          "version": "1.1.4",
+          "publishTimestamp": 1795949922,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@michengai/dsh-codex-ui",
+      "description": "DSH Codex UI — 为 DeepSeek Harness 提供极速历史召回、全屏设置皮肤、原生物理毛玻璃换肤、模块化侧栏与桌面原生窗口菜单 · Input enhancement, settings skin, native glass theme, modular sidebar, and desktop titlebar menu for DSH",
+      "author": "MichengAI",
+      "homepage": "https://github.com/MichengAI/dsh-codex-ui#readme",
+      "versions": [
+        {
+          "version": "2.4.16",
+          "publishTimestamp": 1796303356,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@michengai/dsh-im-connect",
+      "description": "DSH IM Connect — 将主流即时通讯平台接入本机 DeepSeek Harness · Connect major messaging platforms to local DeepSeek Harness agents",
+      "author": "MichengAI",
+      "homepage": "https://github.com/MichengAI/dsh-im-connect#readme",
+      "versions": [
+        {
+          "version": "1.0.58",
+          "publishTimestamp": 1795954695,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@moon16u/dsh-restart",
+      "description": "Schedule a detached DSH restart from inside DSH via /dsh-restart command or dsh_restart agent tool",
+      "homepage": "https://github.com/moon16u/dsh-pouch#readme",
+      "versions": [
+        {
+          "version": "0.4.6",
+          "publishTimestamp": 1794491116,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@oh-my-dsh/dsh-better-subagent",
+      "description": "Standalone DSH plugin: Codex/Claude continuable CLI subagents, wait_subagent, child exit guard and model tiers. Pure ESM, no build step.",
+      "homepage": "https://github.com/omdsh-dev/dsh-better-subagent#readme",
+      "versions": [
+        {
+          "version": "0.5.4",
+          "publishTimestamp": 1794718322,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.2 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@oh-story/dsh",
+      "description": "A DSH plugin for fiction, short-drama, interactive-game, and video-recap production",
+      "homepage": "https://github.com/zenstory-ai/oh-story-dsh#readme",
+      "versions": [
+        {
+          "version": "0.1.30",
+          "publishTimestamp": 1796365004,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-alpha.3 <0.2.4-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@opencode2dsh/dsh-plugin",
+      "description": "Free OpenCode Zen models for DeepSeek Harness (DSH): native dsh-llm adapter plugin, no API key.",
+      "author": "FishBottle7",
+      "homepage": "https://github.com/FishBottle7/opencode2dsh#readme",
+      "versions": [
+        {
+          "version": "0.3.14",
+          "publishTimestamp": 1792496493,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@qic-9821/dsh-plugin-sync",
+      "description": "Keep the DSH plugin set (inventory, configs, enable state, package installs, local bundle binaries) in sync between two machines, with per-capability switches, schedule controls and a settings/panel UI.",
+      "author": "QIC-9821",
+      "homepage": "https://github.com/QIC-9821/dsh-plugin-sync#readme",
+      "versions": [
+        {
+          "version": "0.1.3",
+          "publishTimestamp": 1793943562,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@shatyuka/dsh-llm-codebuddy",
+      "description": "Tencent CodeBuddy plugin for DeepSeek Harness (dsh).",
+      "author": "shatyuka",
+      "homepage": "https://github.com/shatyuka/dsh-llm-codebuddy#readme",
+      "versions": [
+        {
+          "version": "0.11.0",
+          "publishTimestamp": 1794805214,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@t3labs/ohmydsh-triggers",
+      "description": "Triggers: DSH plugin",
+      "homepage": "https://github.com/T3-Venture-Labs-Limited/ohmydsh/tree/main/packages/triggers#readme",
+      "versions": [
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1796186592,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@taxueseek/argo-dsh",
+      "description": "Argo 阿尔戈 — DSH plugin：argo 原生搜索/抓取工具 + web_search seam + wide_research 编排；自带设置页（接入/工具/API 密钥/研究/高级）；argo MCP 19 工具全量面按需挂载。安装：dsh plugin --profile web add @taxueseek/argo-dsh（或从 GitHub main 装：dsh plugin --profile web add \"github:taxueseek/argo#main&path:pa",
+      "versions": [
+        {
+          "version": "2.23.0",
+          "publishTimestamp": 1796365580,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@tianyulinfeng1/dsh-plugin-deepseek-chat",
+      "description": "A DSH plugin that embeds a configurable web chat URL with one-click DeepSeek / Doubao platform presets and two-way bridges desktop conversations with the web chat: three chat entries, an optional auto-loop (web reply → desktop draft only), and a full auto",
+      "author": "sweet560",
+      "homepage": "https://github.com/sweet560/dsh-plugin-deepseek-chat#readme",
+      "versions": [
+        {
+          "version": "1.4.6",
+          "publishTimestamp": 1795429832,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@tomowang/dsh-tui",
+      "description": "Terminal front door for DeepSeek Harness (dsh): an out-of-tree TUI mode bundle over dsh-base",
+      "homepage": "https://github.com/tomowang/dsh-tui#readme",
+      "versions": [
+        {
+          "version": "0.10.4",
+          "publishTimestamp": 1795016743,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": "^0.2.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@wst7/dsh-tam",
+      "description": "DSH plugin: native tam task tools (JSON CLI wrapper) for agent task management.",
+      "homepage": "https://github.com/wst7/tam/tree/main/dsh-plugin",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1794316113,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@xmanrui/dsh-im",
+      "description": "把微信、飞书、企微、钉钉、QQ、Telegram、WhatsApp、Slack、Discord、Matrix接入DSH。 Connect Telegram, WhatsApp, Slack, Discord, Matrix, WeChat, Feishu, WeCom, DingTalk, and QQ to DSH.",
+      "author": "xmanrui",
+      "homepage": "https://github.com/xmanrui/dsh-im#readme",
+      "versions": [
+        {
+          "version": "5.11.0",
+          "publishTimestamp": 1796239848,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@xmoon76/dsh-pi-tui",
+      "description": "The dsh-pi-tui bundle: a TUI surface for DeepSeek Harness profiles (dsh --profile pi-tui)",
+      "author": "XMoon",
+      "homepage": "https://github.com/XMoon/dsh-pi-tui#readme",
+      "versions": [
+        {
+          "version": "0.5.9",
+          "publishTimestamp": 1796142545,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@yangshourong/dsh-plugin-radar-ysr",
+      "description": "Plugin discovery for DeepSeek Harness: multi-source, star-ranked search across GitHub's dsh-plugin topic and the awesome-dsh-plugin curated list, with a bundled offline index and a real offline keyword engine.",
+      "author": "yangshourong",
+      "homepage": "https://github.com/yangshourong/dsh-plugin-radar#readme",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1792729687,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "deepseek-harness-market",
+      "description": "DeepSeek Harness plugin market: browse and search the community catalog inside the sidebar, install, update, enable, disable and remove plugins without leaving the GUI. Ships a host half plus a web client half in one package.",
+      "homepage": "https://github.com/Winnie-0721/dsh-plugin-market#readme",
+      "versions": [
+        {
+          "version": "1.4.1",
+          "publishTimestamp": 1794972991,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "deepseek-harness-peak-reminder",
+      "description": "DeepSeek Harness plugin: live DeepSeek API peak-hours clock, desktop notifications, token usage and cost, account balance, and RTL text.",
+      "author": "Amir Keshtkar",
+      "homepage": "https://github.com/Amir-Keshtkar/deepseek-harness-peak-reminder#readme",
+      "versions": [
+        {
+          "version": "1.8.0",
+          "publishTimestamp": 1795349403,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-a2a-groups",
+      "description": "A2A protocol for DSH: expose a DSH Session as a standard A2A agent, call remote A2A agents, and run invite-only collaboration groups where a group is itself an A2A agent behind a gateway.",
+      "author": "evlon",
+      "homepage": "https://github.com/evlon/dsh-a2a-groups#readme",
+      "versions": [
+        {
+          "version": "0.1.72",
+          "publishTimestamp": 1794360772,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-better-dsh",
+      "description": "Better DSH: a DSH plugin bundle that installs workflow skills, engineering presets, and five independent plugins (goal, subagent, compact, ask-user, ptc). Pure ESM, no build step.",
+      "homepage": "https://github.com/omdsh-dev/dsh-better-dsh#readme",
+      "versions": [
+        {
+          "version": "0.11.7",
+          "publishTimestamp": 1794718869,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.2 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-cert-mcp",
+      "description": "Read-only MCP server exposing the dsh-plugin-attestation registry: certification grades, snapshots and five-dimension evidence for DeepSeek Harness plugins.",
+      "author": "PerryLink",
+      "homepage": "https://github.com/PerryLink/dsh-cert-mcp#readme",
+      "versions": [
+        {
+          "version": "0.2.17",
+          "publishTimestamp": 1795366811,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-chatgpt-sub",
+      "description": "Sign in with ChatGPT (official SIWC) to use ChatGPT plan models in DSH.",
+      "author": "SONGOAO25",
+      "homepage": "https://github.com/songoao25/dsh-chatgpt-sub",
+      "versions": [
+        {
+          "version": "0.11.5",
+          "publishTimestamp": 1796237051,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-codex-subscription",
+      "description": "Use ChatGPT and Codex subscriptions in DeepSeek Harness with OAuth, quota, safe resets, web search, images and Fast mode, and control DSH from the ChatGPT mobile app (Beta)",
+      "author": "WSL043",
+      "homepage": "https://github.com/WSL043/dsh-codex-subscription",
+      "versions": [
+        {
+          "version": "3.2.38",
+          "publishTimestamp": 1796222718,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": "0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-alpha.3 || >=0.2.2-rc.1 <0.2.3-0 || >=0.2.3-alpha.2 <0.2.4-0 || >=0.2.1-alpha.1 <0.2.2-0 || >=0.2.2-alpha.2 <0.2.3-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-cookie-guard",
+      "description": "Caps DSH desktop browser-session cookie lifetime so stale dsh-auth-* cookies can no longer overflow the request header and break startup (HTTP 431 / \"Web authentication failed\").",
+      "author": "kevindawn11-hash",
+      "homepage": "https://github.com/kevindawn11-hash/dsh-cookie-guard#readme",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1793447683,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-deepseek-web-login",
+      "description": "Unofficial DSH plugin: use chat.deepseek.com web models as a DSH LLM provider (browser login capture + PoW solving + SSE streaming + prompting-based tool calls), provider route deepseek-web",
+      "author": "cv-superding",
+      "homepage": "https://github.com/cv-superding/dsh-deepseek-web-login#readme",
+      "versions": [
+        {
+          "version": "2.4.1",
+          "publishTimestamp": 1794733666,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-desktop-link",
+      "description": "DSH sidebar button: open the desktop DSH Web GUI from DSHA on your phone, in one tap.",
+      "author": "lzlrt",
+      "homepage": "https://github.com/lzlrt/dsha-desktop-link#readme",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "publishTimestamp": 1794806716,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-ds-balance",
+      "description": "DSH plugin: shows the DeepSeek account balance at the bottom of the sidebar, with a configuration card on the Plugins page.",
+      "homepage": "https://github.com/dsh-plugin-lab/dsh-ds-balance#readme",
+      "versions": [
+        {
+          "version": "3.2.3",
+          "publishTimestamp": 1796141378,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": "^0.2.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-feiyu-memgate",
+      "description": "DeepSeek Harness (DSH) plugin for the feiyu-memgate memory gateway: automatic recall, remember and search tools, with a bundled gateway.",
+      "author": "N0rmal",
+      "homepage": "https://github.com/N0rmal-114/feiyu-memgate/tree/main/plugins/dsh-feiyu-memgate",
+      "versions": [
+        {
+          "version": "0.5.1",
+          "publishTimestamp": 1796382168,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-alpha.1 <0.2.2-0 || >=0.2.2-alpha.1 <0.2.3-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-finish-notify",
+      "description": "DSH 请求完成后在屏幕角落弹出提醒框，点击回到 DSH",
+      "homepage": "https://github.com/SSSSjll/dsh-notify#readme",
+      "versions": [
+        {
+          "version": "0.7.10",
+          "publishTimestamp": 1794105964,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-gsv-tts",
+      "description": "DSH plugin for read-aloud: local GSV-TTS-Lite cloning, Edge cloud voices, DeepSeek official TTS, lexicon, auto-read and settings panel",
+      "homepage": "https://github.com/TaoruiLiu19/dsh-gsv#readme",
+      "versions": [
+        {
+          "version": "5.5.0",
+          "publishTimestamp": 1795663931,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-hud-capsule",
+      "description": "Always-on desktop capsule + compact 520x720 panel for DeepSeek Harness (DSH plugin + Electron companion)",
+      "homepage": "https://github.com/suianest/dsh-hud#readme",
+      "versions": [
+        {
+          "version": "0.7.0",
+          "publishTimestamp": 1796305145,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-im-cron",
+      "description": "A DeepSeek Harness (DSH) plugin for dsh-im — adds scheduled notify / script / agent tasks to IM chats",
+      "homepage": "https://github.com/mashago/dsh-im-cron#readme",
+      "versions": [
+        {
+          "version": "0.3.3",
+          "publishTimestamp": 1796058671,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.0 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-isolation-gate",
+      "description": "Access gate for AI coding harnesses (DSH plugin + Claude Code hook): per-directory deny/read/full, roster groups, audit log, model-facing tools with owner-approved widening.",
+      "homepage": "https://github.com/huanlin-labs/dsh-isolation-gate#readme",
+      "versions": [
+        {
+          "version": "1.13.13",
+          "publishTimestamp": 1794799779,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-keeper-plugin",
+      "description": "DSH Keeper — manage DSH workspace sessions, plugins, sidebar entries, and notifications in one place. DSH 管家：集中管理 DSH 的会话、插件、侧栏入口与通知。",
+      "author": "supaleyer",
+      "homepage": "https://github.com/swrabbit/dsh-keeper#readme",
+      "versions": [
+        {
+          "version": "0.1.8",
+          "publishTimestamp": 1796316111,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-key-managment",
+      "description": "Per-provider API key pool with manual switching for DSH providers",
+      "homepage": "https://github.com/AhYi8/dsh-key-managment#readme",
+      "versions": [
+        {
+          "version": "1.7.0",
+          "publishTimestamp": 1796432638,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-local-history",
+      "description": "Import DeepSeek chat exports into regular local DSH Go conversations.",
+      "homepage": "https://github.com/DIONG39/dsh-local-history#readme",
+      "versions": [
+        {
+          "version": "0.1.5",
+          "publishTimestamp": 1795154274,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.2.3-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-market-pro",
+      "description": "DSH 插件市场Pro — Agent-native DSH plugin market (plugins, Agent skills & MCP) for DeepSeek Harness with 30,000+ plugins, 100 curated skills, 200 curated MCPs, and /market-pro AI discovery.",
+      "author": "bruc3van",
+      "homepage": "https://dsh-market-pro.com",
+      "versions": [
+        {
+          "version": "1.22.1",
+          "publishTimestamp": 1796435547,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-mirsa",
+      "description": "DSH plugin: run MIRSA on Rust source annotations and render verdicts with evidence",
+      "homepage": "https://github.com/990466307/mirsa#readme",
+      "versions": [
+        {
+          "version": "0.1.6",
+          "publishTimestamp": 1793594783,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-nuphus-mcp",
+      "description": "DeepSeek Harness (DSH) plugin: mount the nuphus-mcp desktop automation MCP server as native tools (mcp__nuphus-mcp__*).",
+      "homepage": "https://github.com/mrpulor-gh/dsh-nuphus-mcp#readme",
+      "versions": [
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1794145123,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-office-tools",
+      "description": "DSH model-facing Office tools: create, read, and update Word (.docx), Excel (.xlsx), and PowerPoint (.pptx) files inside the session workspace, entirely through the official DSH filesystem service.",
+      "author": "kw78",
+      "homepage": "https://github.com/kw78/dsh-office-tools#readme",
+      "versions": [
+        {
+          "version": "1.0.9",
+          "publishTimestamp": 1796022242,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.6 || ^0.1.1-rc.0 || ^0.1.2-alpha.0 || ^0.1.5-alpha.0 || ^0.2.0-rc.1 || ^0.2.1-rc.3 || ^0.2.2-rc.5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-ops",
+      "description": "Native file and PTC tools for DSH on Windows x64, Linux x64 and macOS arm64/x64; Windows-only optional Bash payload and host PowerShell integration",
+      "homepage": "https://github.com/T-Auto/dsh-ops#readme",
+      "versions": [
+        {
+          "version": "0.5.7",
+          "publishTimestamp": 1795766539,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.2.3-0 || 0.2.3-alpha.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-appshot",
+      "description": "dsh-plugin-appshot — a DeepSeek Harness plugin for macOS and Windows context screenshot capture.",
+      "author": "TaurusWood",
+      "homepage": "https://github.com/TaurusWood/dsh-plugin-appshot#readme",
+      "versions": [
+        {
+          "version": "0.4.2",
+          "publishTimestamp": 1790577038,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-conversation-purge",
+      "description": "DSH plugin: permanently delete conversations, optionally together with their documents, attachments and subagent records.",
+      "author": "rz-123",
+      "homepage": "https://github.com/rz-123/dsh-plugin-conversation-purge#readme",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1793523499,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-entry-check",
+      "description": "Check an awesome-dsh-plugin catalog entry before submitting it: filename, name/url agreement, subpackage path, the 23 categories, a bilingual description, the icon, and the aggregation-bundle hint. Sixteen rules, no network.",
+      "author": "zjukop3",
+      "homepage": "https://github.com/zjukop3/dsh-vertical-kit/tree/main/packages/dsh-plugin-entry-check",
+      "versions": [
+        {
+          "version": "0.1.5",
+          "publishTimestamp": 1795510680,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-ima-sync",
+      "description": "DSH plugin: auto-upload conversation progress to Tencent IMA (daily note + Work knowledge base), mirroring the local Claude Code ima-upload workflow",
+      "homepage": "https://github.com/nan1010082085/dsh-plugin-ima-sync#readme",
+      "versions": [
+        {
+          "version": "0.8.4",
+          "publishTimestamp": 1795695243,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-marketplace",
+      "description": "Discover, install, update and uninstall plugins in the active DSH Desktop or Web profile.",
+      "homepage": "https://github.com/Scorp1o117/dsh-plugin-marketplace",
+      "versions": [
+        {
+          "version": "0.5.11",
+          "publishTimestamp": 1795705115,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.1 || >=0.2.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-message-history",
+      "description": "Native DSH plugin for persistent message history navigation via arrow keys",
+      "author": "Domush",
+      "homepage": "https://github.com/Domush/dsh-plugin-message-history#readme",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "publishTimestamp": 1794515478,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-opencode-go-usage",
+      "description": "DeepSeek Harness (DSH) plugin: live OpenCode Go subscription usage (rolling 5h, weekly and monthly windows) beside the composer, with a click-open detail card. DSH 插件：在输入框下方实时查看 OpenCode Go 套餐额度用量。",
+      "author": "keyblues",
+      "homepage": "https://github.com/keyblues/dsh-plugin-opencode-go-usage#readme",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "publishTimestamp": 1795844683,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-snapshot",
+      "description": "Aligned with dsh-plugin-updater 3.3.5: safety levels, risk-graded update plan, preflight, target-version compatibility (engines + peerDependencies), health gate with auto rollback, allowBuilds-aware installs, snapshot/rollback and static diagnostics.",
+      "author": "YG",
+      "homepage": "https://github.com/Uesccda/dsh-plugin-snapshot#readme",
+      "versions": [
+        {
+          "version": "0.3.9",
+          "publishTimestamp": 1796367881,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-soulbridge",
+      "description": "Inject soulbridge context into DSH sessions and feed user turns back as observations.",
+      "homepage": "https://github.com/Jason0826/dsh-plugin-soulbridge#readme",
+      "versions": [
+        {
+          "version": "0.0.137",
+          "publishTimestamp": 1794409863,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-trim",
+      "description": "Audit DSH plugin token cost and compatibility conflicts, then apply a reversible trim plan",
+      "author": "Starlit-Sky-code",
+      "homepage": "https://github.com/Starlit-Sky-code/dsh-plugin-trim/tree/main/packages/plugin-trim#readme",
+      "versions": [
+        {
+          "version": "0.5.11",
+          "publishTimestamp": 1795915611,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-update-entry",
+      "description": "Update entry before each DSH plugin card switch: pick a version and read its release notes without opening the detail page.",
+      "author": "createjy",
+      "homepage": "https://github.com/createjy/dsh-plugin-update-entry#readme",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "publishTimestamp": 1795097065,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": "^0.2.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-publish-helper",
+      "description": "DSH plugin publishing assistant: discover by topic, check listing readiness, generate the registry entry, open the pull request and show a settings page.",
+      "author": "fubai-fenzhi",
+      "homepage": "https://github.com/fubai-fenzhi/dsh-publish-helper",
+      "versions": [
+        {
+          "version": "0.24.0",
+          "publishTimestamp": 1796035158,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-remote-control-plugin",
+      "description": "Remote control for DSH: a Devices panel that discovers other DSH desktops signed into the same account, pairs with them once, and drives their sessions.",
+      "author": "Kangrong Hu",
+      "homepage": "https://www.npmjs.com/package/dsh-remote-control-plugin",
+      "versions": [
+        {
+          "version": "0.7.68",
+          "publishTimestamp": 1795128569,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-rtk-minimal",
+      "description": "Minimal DSH plugin: rewrites every bash tool call through `rtk`.",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1794159955,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-socratic",
+      "description": "Socratic tutor tools for DSH: cited retrieval, page images, chapter index, session review, embedded console. Teaching behaviour lives in dsh-socratic-persona.",
+      "author": "Icefox12138",
+      "homepage": "https://github.com/Icefox12138/socratic-tutor/tree/main/plugin-socratic#readme",
+      "versions": [
+        {
+          "version": "0.5.2",
+          "publishTimestamp": 1795498501,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.2 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-split-panel-picker",
+      "description": "DSH plugin: split-panel model and reasoning-effort picker for the composer.",
+      "versions": [
+        {
+          "version": "0.5.3",
+          "publishTimestamp": 1796006361,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-syn-config",
+      "description": "Cross-platform (macOS + Windows) DeepSeek Harness plugin that syncs DSH config — skills, profile settings, AGENTS.md — with a private dsh-config repository.",
+      "homepage": "https://github.com/Dreamaniax/dsh-syn-config#readme",
+      "versions": [
+        {
+          "version": "0.8.14",
+          "publishTimestamp": 1794819477,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-team-control",
+      "description": "Expose the local dsh-team sidecar as model-facing tools (dsh_team_create / dsh_team_spawn / dsh_team_status / dsh_team_task / dsh_team_send / dsh_team_report_task / dsh_team_dispatch / dsh_team_control / dsh_team_approve / dsh_team_report), spawn real DSH",
+      "homepage": "https://github.com/hunmer/dsh-team-control#readme",
+      "versions": [
+        {
+          "version": "0.3.2",
+          "publishTimestamp": 1796120654,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-ustc-quota",
+      "description": "Live 3h/12h/24h USTC token quota card in the DSH sidebar (works with the USTC TokenWorks distribution).",
+      "homepage": "https://github.com/Awenforever/dsh-ustc-quota#readme",
+      "versions": [
+        {
+          "version": "3.7.5",
+          "publishTimestamp": 1796399868,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-where-did-my-tokens-go",
+      "description": "DSH plugin: realtime token counter after the deep-thinking indicator",
+      "homepage": "https://github.com/RevxZxCx/dsh-where-did-my-tokens-go#readme",
+      "versions": [
+        {
+          "version": "1.9.3",
+          "publishTimestamp": 1793273374,
+          "source": {
+            "type": "npm",
+            "registry": "https://mirrors.cloud.tencent.com/npm/"
+          }
+        }
+      ]
+    }
+  ]
+}
