@@ -3,3 +3,7 @@ node_modules/
 scan-results.tsv
 candidates.tsv
 build-failures.txt
+
+# Maintainer notes: local machine paths and account names, never published.
+HANDOFF.md
+.workbuddy/
