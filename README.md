@@ -70,6 +70,22 @@ A later layer wins; the whole `config` object is replaced. Override the rows you
 
 Restate every index source you want to keep, because the override does not merge.
 
+## Install any plugin, with or without the catalog
+
+A plugin does not have to be in `index.json` to install. `scripts/fetch-bundle.mjs` resolves a bundle using only hosts an intranet machine can reach, and prints a spec `install_bundle` accepts:
+
+```sh
+# a package on the npm mirror: prints `dsh-ide-git@0.38.4`
+node scripts/fetch-bundle.mjs dsh-ide-git
+
+# a GitHub repository, rebuilt file by file over jsDelivr: prints a local directory
+node scripts/fetch-bundle.mjs KannaKuron/dsh-ide-git@0.38.4 --out ./fetched
+```
+
+A package name resolves through the mirror's packument, so no index is involved. A repository is mirrored by jsDelivr file by file; the script walks the directory listing, downloads every file, checks each against the size the listing states, and writes a directory to install from an absolute path. It refuses anything whose root has no `package.json` or no `dsh.bundle`, and anything whose `engines.dsh` excludes the running DSH version.
+
+`scripts/test-fetch-install.ps1` installs such a directory into a throwaway profile under the OS temp directory and asserts the profile records it.
+
 ## Rebuild the catalog
 
 `catalog.txt` lists the packages in display order. `scripts/build-index.mjs` asks the mirror for each one, keeps only packages that declare `dsh.bundle`, checks that every tarball the index lists is actually served, and writes `index.json`:
@@ -93,6 +109,8 @@ pwsh -File scripts/test-profile.ps1
 - The index is third-party data. DSH checks its format, not the claims in it, and nothing here scans packages for malware. Install only what you trust.
 - The catalog only knows what the mirror holds at build time. A package published later is installable by name but not listed until `catalog.txt` is updated and this package is republished.
 - jsDelivr caches files. A new release of this package can take minutes to appear at the unpinned URL; `https://purge.jsdelivr.net/npm/dsh-mirror-installer/index.json` clears it.
+- `fetch-bundle.mjs` checks a GitHub file against the size jsDelivr's listing states, which is rounded to two decimals. That catches a truncated or substituted file, not a rewritten one; transport is HTTPS, and jsDelivr is the trust boundary.
+- jsDelivr serves a repository by tag or branch, not by commit SHA, so a rebuilt directory is not pinned to an immutable revision the way an index `git` entry would be.
 
 ## 中文说明
 
@@ -110,4 +128,6 @@ pwsh -File scripts/test-profile.ps1
 
 本地验证：`pwsh -File scripts/test-profile.ps1`，会在系统临时目录建一个一次性 DSH_HOME 做配置合成，不碰真实的 `~/.dsh`。
 
-限制：索引是第三方数据，DSH 只校验格式，不做恶意代码检测；目录只包含打包时镜像上已有的版本。
+按名字或仓库抓取：`node scripts/fetch-bundle.mjs dsh-ide-git` 走镜像 packument，输出 `dsh-ide-git@0.38.4`；`node scripts/fetch-bundle.mjs KannaKuron/dsh-ide-git@0.38.4 --out ./fetched` 经 jsDelivr 逐文件重建 GitHub 仓库，输出一个本地目录的绝对路径。根目录没有 `package.json` 或没有 `dsh.bundle` 的仓库会被明确拒绝。`pwsh -File scripts/test-fetch-install.ps1 -BundleDir <目录>` 会在临时 profile 里真装一次并断言生效。
+
+限制：索引是第三方数据，DSH 只校验格式，不做恶意代码检测；目录只包含打包时镜像上已有的版本。GitHub 重建按 jsDelivr 目录页显示的大小校验（两位小数），能发现截断或替换，发现不了改写；jsDelivr 只按 tag 或 branch 提供仓库，不认 commit SHA，所以重建出的目录不像索引里的 `git` 条目那样固定在不可变版本上。

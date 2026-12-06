@@ -1,6 +1,6 @@
 {
   "name": "dsh-mirror-installer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Install DSH plugins on a network that cannot reach npmjs or GitHub: points the profile's plugin manager at the npm mirror it can reach, and adds a mirror-backed plugin index to the Discover tab.",
   "type": "module",
   "icon": "icon.svg",
